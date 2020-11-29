@@ -1,3 +1,3 @@
 ### Google
 
-[See Google Bugs Page](Google Bugs)
+[[See Google Bugs Page|Google Bugs]]
